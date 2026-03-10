@@ -1,0 +1,118 @@
+# OpenClaw Skills 开发
+# =====================
+
+# Python 编译文件
+*.py[cod]
+*$py.class
+*.so
+__pycache__/
+*.pyc
+
+# Python 虚拟环境
+venv/
+env/
+ENV/
+.venv/
+*.egg
+*.egg-info/
+dist-python/
+build/
+*.whl
+
+# IDE 和编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.iml
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.nfs*
+
+# 日志文件
+*.log
+logs/
+*.log.*
+
+# 临时文件
+*.tmp
+*.temp
+*.bak
+*.cache
+*.pid
+*.seed
+*.pid.lock
+
+# 环境变量和配置
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+*.crt
+
+# 测试和覆盖率
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# 文档生成
+docs/_build/
+site/
+
+# 数据库
+*.db
+*.sqlite
+*.sqlite3
+
+# 缓存目录
+.cache/
+.pytest_cache/
+
+# 发布包（可选，如果需要提交发布包则注释掉）
+# dist/
+# *.tar.gz
+# *.zip
+
+# 备份文件
+*.orig
+*.backup
+
+# NewsMLB 缓存
+news_cache/
+*.json.bak
+
+# 调试文件
+debug/
+*.debug
+
+# Skills 示例文件
+skills/example-skill
+skills/examples
+skills/templates
+
+# Skills 开发指南
+OPENCLAW_SKILLS_开发完全指南.md
+ 
